@@ -1,0 +1,13 @@
+{
+  "name": "firstwebapp",
+  "version": "1.0.0",
+  "description": "This repository contains a tiny Node.js + Express web app that serves a static greeting card page and provides a small API for quick checks.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
